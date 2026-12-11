@@ -18,13 +18,12 @@
 6. [How the System Behaves](#-how-the-system-behaves)
 7. [Admin Mode](#-admin-mode)
 8. [Message Database](#-message-database)
-9. [Pin Mapping](#-pin-mapping)
-10. [Code Organisation](#-code-organisation)
-11. [Getting Started](#-getting-started)
-12. [Troubleshooting](#-troubleshooting)
-13. [Skills Demonstrated](#-skills-demonstrated)
-14. [Future Scope](#-future-scope)
-15. [Author](#-author)
+9. [Code Organisation](#-code-organisation)
+10. [Getting Started](#-getting-started)
+11. [Troubleshooting](#-troubleshooting)
+12. [Skills Demonstrated](#-skills-demonstrated)
+13. [Future Scope](#-future-scope)
+14. [Author](#-author)
 
 ---
 
@@ -181,21 +180,6 @@ typedef struct {
 
 > ℹ️ Messages 3 & 4 share **10:15**, and 6 & 7 share **09:45**. These are shown one after the other.
 
-## 📌 Pin Mapping
-
-> ✏️ Replace with the pins used in your code / schematic.
-
-| Peripheral | Signal | LPC2148 Pin |
-|-----------|--------|-------------|
-| LCD | Data lines | `P0.__ - P0.__` |
-| LCD | RS / RW / EN | `P0.__` / `P0.__` / `P0.__` |
-| Keypad | Rows | `P1.__ - P1.__` |
-| Keypad | Columns | `P1.__ - P1.__` |
-| Admin switch | Input | `P0.__` |
-| LM35 | Analog out | `AD0.__` |
-| Green LED | Output | `P0.__` |
-| Red LED | Output | `P0.__` |
-| Buzzer | Output | `P0.__` |
 
 ## 📂 Code Organisation
 
